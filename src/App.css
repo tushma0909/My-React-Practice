@@ -34,7 +34,10 @@
 }
 
 .card {
-  padding: 2em;
+  padding: 20px;
+  border: 5px solid gold;
+  margin:20px;
+  border-radius: 10px;
 }
 
 .read-the-docs {
